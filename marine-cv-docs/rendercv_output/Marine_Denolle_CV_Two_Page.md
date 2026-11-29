@@ -37,6 +37,31 @@
 
 
 
+# Awards
+**2023:** Invited Professorship, Ecole Normale Supérieure rue d'Ulm-Paris
+
+**2023:** Data Science Fellow, eScience Institute, University of Washington
+
+**2019:** Charles F. Richter Early Career Award, Seismological Society of America
+
+**2019:** Kavli Frontiers of Science Fellow, National Academy of Sciences
+
+**2019:** Radcliffe Assistant Professorship, Institute for Advanced Study
+
+**2018:** CAREER Award, NSF
+
+**2017:** David and Lucile Packard Foundation Fellowship, David and Lucile Packard Foundation
+
+**2016:** Outstanding Reviewer, Geophysical Research Letters
+
+**2015:** Outstanding Reviewer, Geophysical Journal International
+
+**2012:** AGU Outstanding Student Paper Award, American Geophysical Union
+
+**2012:** SSA Student Presentation Award, Seismological Society of America
+
+**2010:** AGU Outstanding Student Paper Award, American Geophysical Union
+
 # Employment
 ## **Consultant**, Aligned HQ
 
@@ -84,55 +109,6 @@ Institute of Geophysics and Planetary Physics
 
 
 
-# Awards
-## **Invited Professorship** Ecole Normale Supérieure rue d'Ulm-Paris2023
-
-
-
-## **Data Science Fellow** eScience Institute, University of Washington2023
-
-
-
-## **Charles F. Richter Early Career Award** Seismological Society of America2019
-
-
-
-## **Kavli Frontiers of Science Fellow** National Academy of Sciences2019
-
-
-
-## **Radcliffe Assistant Professorship** Institute for Advanced Study2019
-
-
-
-## **CAREER Award** NSF2018
-
-
-
-## **David and Lucile Packard Foundation Fellowship** David and Lucile Packard Foundation2017
-
-
-
-## **Outstanding Reviewer** Geophysical Research Letters2016
-
-
-
-## **Outstanding Reviewer** Geophysical Journal International2015
-
-
-
-## **AGU Outstanding Student Paper Award** American Geophysical Union2012
-
-
-
-## **SSA Student Presentation Award** Seismological Society of America2012
-
-
-
-## **AGU Outstanding Student Paper Award** American Geophysical Union2010
-
-
-
 # Selected Publications Legend
 **Author Notation:** **Bold**: Marine A. Denolle. *Italic*: mentored students and postdocs. Full list: Marine_Denolle_Publications_Only.pdf
 
@@ -164,6 +140,12 @@ Institute of Geophysics and Planetary Physics
 ## *K. Okubo*, B. Delbridge, **M. Denolle** (2024). **Monitoring velocity change over 20 years at Parkfield**. Journal of Geophysical Research: Solid Earth, 129(4), e2023JB028084, [10.1029/2023JB028084](https://doi.org/10.1029/2023JB028084)
 
 2024
+
+
+
+## *C. Jiang*, **M. A. Denolle** (2020). **NoisePy: A new high-performance python tool for ambient-noise seismology**. Seismological Research Letters, 91(3), 1853–1866, [10.1785/0220190364](https://doi.org/10.1785/0220190364)
+
+2020
 
 
 

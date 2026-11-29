@@ -156,6 +156,32 @@
   ],
 )
 
+== Awards
+
+#strong[2023:] Invited Professorship, Ecole Normale Supérieure rue d'Ulm-Paris
+
+#strong[2023:] Data Science Fellow, eScience Institute, University of Washington
+
+#strong[2019:] Charles F. Richter Early Career Award, Seismological Society of America
+
+#strong[2019:] Kavli Frontiers of Science Fellow, National Academy of Sciences
+
+#strong[2019:] Radcliffe Assistant Professorship, Institute for Advanced Study
+
+#strong[2018:] CAREER Award, NSF
+
+#strong[2017:] David and Lucile Packard Foundation Fellowship, David and Lucile Packard Foundation
+
+#strong[2016:] Outstanding Reviewer, Geophysical Research Letters
+
+#strong[2015:] Outstanding Reviewer, Geophysical Journal International
+
+#strong[2012:] AGU Outstanding Student Paper Award, American Geophysical Union
+
+#strong[2012:] SSA Student Presentation Award, Seismological Society of America
+
+#strong[2010:] AGU Outstanding Student Paper Award, American Geophysical Union
+
 == Employment
 
 #regular-entry(
@@ -246,164 +272,6 @@
   ],
 )
 
-== Awards
-
-#education-entry(
-  [
-    #strong[Invited Professorship] Ecole Normale Supérieure rue d'Ulm-Paris
-
-  ],
-  [
-    2023
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
-#education-entry(
-  [
-    #strong[Data Science Fellow] eScience Institute, University of Washington
-
-  ],
-  [
-    2023
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
-#education-entry(
-  [
-    #strong[Charles F. Richter Early Career Award] Seismological Society of America
-
-  ],
-  [
-    2019
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
-#education-entry(
-  [
-    #strong[Kavli Frontiers of Science Fellow] National Academy of Sciences
-
-  ],
-  [
-    2019
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
-#education-entry(
-  [
-    #strong[Radcliffe Assistant Professorship] Institute for Advanced Study
-
-  ],
-  [
-    2019
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
-#education-entry(
-  [
-    #strong[CAREER Award] NSF
-
-  ],
-  [
-    2018
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
-#education-entry(
-  [
-    #strong[David and Lucile Packard Foundation Fellowship] David and Lucile Packard Foundation
-
-  ],
-  [
-    2017
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
-#education-entry(
-  [
-    #strong[Outstanding Reviewer] Geophysical Research Letters
-
-  ],
-  [
-    2016
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
-#education-entry(
-  [
-    #strong[Outstanding Reviewer] Geophysical Journal International
-
-  ],
-  [
-    2015
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
-#education-entry(
-  [
-    #strong[AGU Outstanding Student Paper Award] American Geophysical Union
-
-  ],
-  [
-    2012
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
-#education-entry(
-  [
-    #strong[SSA Student Presentation Award] Seismological Society of America
-
-  ],
-  [
-    2012
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
-#education-entry(
-  [
-    #strong[AGU Outstanding Student Paper Award] American Geophysical Union
-
-  ],
-  [
-    2010
-
-  ],
-  main-column-second-row: [
-  ],
-)
-
 == Selected Publications Legend
 
 #strong[Author Notation:] #strong[Bold]: Marine A. Denolle. #emph[Italic]: mentored students and postdocs. Full list: Marine\_Denolle\_Publications\_Only.pdf
@@ -469,6 +337,19 @@
   ],
   [
     2024
+
+  ],
+  main-column-second-row: [
+  ],
+)
+
+#regular-entry(
+  [
+    #emph[C. Jiang], #strong[M. A. Denolle] (2020). #strong[NoisePy: A new high-performance python tool for ambient-noise seismology]. Seismological Research Letters, 91(3), 1853–1866, #link("https://doi.org/10.1785/0220190364")[10.1785\/0220190364]
+
+  ],
+  [
+    2020
 
   ],
   main-column-second-row: [

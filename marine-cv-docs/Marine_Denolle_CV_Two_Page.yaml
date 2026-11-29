@@ -45,8 +45,32 @@ cv:
         degree: Bachelor
         date: '2006'
         location: Paris, France
+    awards:
+      - label: '2023'
+        details: Invited Professorship, Ecole Normale Supérieure rue d'Ulm-Paris
+      - label: '2023'
+        details: Data Science Fellow, eScience Institute, University of Washington
+      - label: '2019'
+        details: Charles F. Richter Early Career Award, Seismological Society of America
+      - label: '2019'
+        details: Kavli Frontiers of Science Fellow, National Academy of Sciences
+      - label: '2019'
+        details: Radcliffe Assistant Professorship, Institute for Advanced Study
+      - label: '2018'
+        details: CAREER Award, NSF
+      - label: '2017'
+        details: David and Lucile Packard Foundation Fellowship, David and Lucile Packard Foundation
+      - label: '2016'
+        details: Outstanding Reviewer, Geophysical Research Letters
+      - label: '2015'
+        details: Outstanding Reviewer, Geophysical Journal International
+      - label: '2012'
+        details: AGU Outstanding Student Paper Award, American Geophysical Union
+      - label: '2012'
+        details: SSA Student Presentation Award, Seismological Society of America
+      - label: '2010'
+        details: AGU Outstanding Student Paper Award, American Geophysical Union
     employment: !include employment.yaml
-    awards: !include awards.yaml
     selected_publications_legend:
       - label: Author Notation
         details: '**Bold**: Marine A. Denolle. *Italic*: mentored students and postdocs. Full list: Marine_Denolle_Publications_Only.pdf'
@@ -111,6 +135,16 @@ cv:
         journal: 'Journal of Geophysical Research: Solid Earth, 129(4), e2023JB028084'
         date: 2024-01
         citations: 17
+      - title: 'NoisePy: A new high-performance python tool for ambient-noise seismology'
+        authors:
+        - '*C. Jiang*'
+        - '**M. A. Denolle**'
+        summary: null
+        doi: 10.1785/0220190364
+        url: https://doi.org/10.1785/0220190364
+        journal: Seismological Research Letters, 91(3), 1853–1866
+        date: 2020-01
+        citations: 73
       - title: Convolutional neural network for earthquake detection and location
         authors:
         - '*T. Perol*'

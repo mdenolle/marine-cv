@@ -21,6 +21,7 @@ def _inputs():
         load(two_page.SELECTION),
         load(two_page.PUBLICATIONS),
         load(two_page.EDUCATION),
+        load(two_page.AWARDS),
     )
 
 
@@ -29,8 +30,8 @@ def test_committed_copy_matches_sources() -> None:
 
 
 def test_sections_and_selection() -> None:
-    cv_text, dois, pubs, edu = _inputs()
-    out = two_page.build(cv_text, dois, pubs, edu)
+    cv_text, dois, pubs, edu, awards = _inputs()
+    out = two_page.build(cv_text, dois, pubs, edu, awards)
     assert "publications: !include" not in out
     assert "employment: !include employment.yaml" in out
     assert "Lycée" not in out  # degrees only
@@ -40,6 +41,9 @@ def test_sections_and_selection() -> None:
     parsed = yaml.load(out, Loader=loader)
     selected = parsed["cv"]["sections"]["selected_publications"]
     assert [p["doi"] for p in selected] == dois
+    award_rows = parsed["cv"]["sections"]["awards"]
+    assert len(award_rows) == len(awards)
+    assert award_rows[0] == {"label": str(awards[0]["date"]), "details": f"{awards[0]['institution']}, {awards[0]['area']}"}
     assert all(any("Denolle" in a for a in p["authors"]) for p in selected)
 
 
@@ -51,6 +55,6 @@ def test_shorten_authors_keeps_denolle() -> None:
 
 
 def test_unknown_doi_fails() -> None:
-    cv_text, _, pubs, edu = _inputs()
+    cv_text, _, pubs, edu, awards = _inputs()
     with pytest.raises(ValueError, match="10.0000/nope"):
-        two_page.build(cv_text, ["10.0000/nope"], pubs, edu)
+        two_page.build(cv_text, ["10.0000/nope"], pubs, edu, awards)

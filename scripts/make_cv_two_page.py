@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Write Marine_Denolle_CV_Two_Page.yaml: a two-page CV built from the full CV.
 
-Sections: Research Impact Summary, Education (degrees), Employment, Awards and
+Sections: Research Impact Summary, Education (degrees), Awards (one line each),
+Employment and
 Selected Publications. The header and design come from Marine_Denolle_CV.yaml;
 the selected papers are listed by DOI in two_page_selected_publications.yaml.
 The deploy workflow runs this before rendering and warns if the PDF exceeds
@@ -22,6 +23,7 @@ TARGET = CV_DIR / "Marine_Denolle_CV_Two_Page.yaml"
 SELECTION = CV_DIR / "two_page_selected_publications.yaml"
 PUBLICATIONS = CV_DIR / "publications_section.yaml"
 EDUCATION = CV_DIR / "education.yaml"
+AWARDS = CV_DIR / "awards.yaml"
 
 MAX_AUTHORS = 6  # longer lists are shortened, always keeping M. Denolle
 DEGREES = ("PhD", "Master", "Bachelor")
@@ -63,7 +65,9 @@ def _block(text: str, start: str, end: str) -> str:
     return text[i:j]
 
 
-def build(cv_text: str, dois: list[str], publications: list[dict], education: list[dict]) -> str:
+def build(
+    cv_text: str, dois: list[str], publications: list[dict], education: list[dict], awards: list[dict]
+) -> str:
     header = _block(cv_text, "cv:\n", "  sections:")
     design = _block(cv_text, "design:\n", "settings:")
     # Compact employment: one line for position and employer, dates on the left
@@ -85,6 +89,12 @@ def build(cv_text: str, dois: list[str], publications: list[dict], education: li
     sections = {
         "education": degrees,
         "selected_publications": selected_publications(dois, publications),
+        # One line per award ("2019: Award, Organization"): the full CV's
+        # education-style entries reserve an empty second row each
+        "awards": [
+            {"label": str(a["date"]), "details": f"{a['institution']}, {a['area']}"}
+            for a in awards
+        ],
     }
     dump = lambda obj: yaml.safe_dump(obj, allow_unicode=True, sort_keys=False, width=4096)
     indent = lambda s, n: "".join(" " * n + line if line.strip() else line for line in s.splitlines(True))
@@ -95,8 +105,10 @@ def build(cv_text: str, dois: list[str], publications: list[dict], education: li
         + "  sections:\n"
         + "    research_impact_summary: !include research_impact_summary.yaml\n"
         + "    education:\n" + indent(dump(sections["education"]), 6)
+        # Awards before Employment: one-line rows do not split across pages,
+        # employment entries do, so this order fills page 1
+        + "    awards:\n" + indent(dump(sections["awards"]), 6)
         + "    employment: !include employment.yaml\n"
-        + "    awards: !include awards.yaml\n"
         + "    selected_publications_legend:\n"
         + "      - label: Author Notation\n"
         + "        details: '**Bold**: Marine A. Denolle. *Italic*: mentored students and postdocs. Full list: Marine_Denolle_Publications_Only.pdf'\n"
@@ -117,6 +129,7 @@ def main() -> int:
             yaml.safe_load(SELECTION.read_text(encoding="utf-8")),
             yaml.safe_load(PUBLICATIONS.read_text(encoding="utf-8")),
             yaml.safe_load(EDUCATION.read_text(encoding="utf-8")),
+            yaml.safe_load(AWARDS.read_text(encoding="utf-8")),
         )
     except (ValueError, KeyError) as exc:
         print(f"Error: {exc}", file=sys.stderr)
