@@ -29,15 +29,17 @@ jobs:
       - name: Install project dependencies
         run: uv sync --frozen --all-extras
 
+      # Output names say which version each file is; README.md in
+      # rendercv_output/ lists them with download links.
       - name: Render full CV
         run: |
           uv run --frozen rendercv render \
             marine-cv-docs/Marine_Denolle_CV.yaml \
-            --typst-path rendercv_output/Marine_Denolle_CV.typ \
-            --pdf-path rendercv_output/Marine_Denolle_CV.pdf \
-            --markdown-path rendercv_output/Marine_Denolle_CV.md \
-            --html-path rendercv_output/Marine_Denolle_CV.html \
-            --png-path rendercv_output/Marine_Denolle_CV.png
+            --typst-path rendercv_output/Marine_Denolle_CV_Full.typ \
+            --pdf-path rendercv_output/Marine_Denolle_CV_Full.pdf \
+            --markdown-path rendercv_output/Marine_Denolle_CV_Full.md \
+            --html-path rendercv_output/Marine_Denolle_CV_Full.html \
+            --png-path rendercv_output/Marine_Denolle_CV_Full.png
 
       - name: Generate department CV sections
         run: |
@@ -47,32 +49,49 @@ jobs:
         run: |
           uv run --frozen rendercv render \
             marine-cv-docs/Marine_Denolle_Dept_CV.yaml \
-            --typst-path rendercv_output/Marine_Denolle_Dept_CV.typ \
-            --pdf-path rendercv_output/Marine_Denolle_Dept_CV.pdf \
-            --markdown-path rendercv_output/Marine_Denolle_Dept_CV.md \
-            --html-path rendercv_output/Marine_Denolle_Dept_CV.html \
-            --png-path rendercv_output/Marine_Denolle_Dept_CV.png
+            --typst-path rendercv_output/Marine_Denolle_CV_Department.typ \
+            --pdf-path rendercv_output/Marine_Denolle_CV_Department.pdf \
+            --markdown-path rendercv_output/Marine_Denolle_CV_Department.md \
+            --html-path rendercv_output/Marine_Denolle_CV_Department.html \
+            --png-path rendercv_output/Marine_Denolle_CV_Department.png
 
       - name: Render CV without publications
         run: |
           uv run --frozen python scripts/make_cv_without_publications.py
           uv run --frozen rendercv render \
-            marine-cv-docs/Marine_Denolle_CV_no_publications.yaml \
-            --typst-path rendercv_output/Marine_Denolle_CV_no_publications.typ \
-            --pdf-path rendercv_output/Marine_Denolle_CV_no_publications.pdf \
-            --markdown-path rendercv_output/Marine_Denolle_CV_no_publications.md \
-            --html-path rendercv_output/Marine_Denolle_CV_no_publications.html \
-            --png-path rendercv_output/Marine_Denolle_CV_no_publications.png
+            marine-cv-docs/Marine_Denolle_CV_No_Publications.yaml \
+            --typst-path rendercv_output/Marine_Denolle_CV_No_Publications.typ \
+            --pdf-path rendercv_output/Marine_Denolle_CV_No_Publications.pdf \
+            --markdown-path rendercv_output/Marine_Denolle_CV_No_Publications.md \
+            --html-path rendercv_output/Marine_Denolle_CV_No_Publications.html \
+            --png-path rendercv_output/Marine_Denolle_CV_No_Publications.png
 
-      - name: Render publications list
+      - name: Render two-page CV
+        run: |
+          uv run --frozen python scripts/make_cv_two_page.py
+          uv run --frozen rendercv render \
+            marine-cv-docs/Marine_Denolle_CV_Two_Page.yaml \
+            --typst-path rendercv_output/Marine_Denolle_CV_Two_Page.typ \
+            --pdf-path rendercv_output/Marine_Denolle_CV_Two_Page.pdf \
+            --markdown-path rendercv_output/Marine_Denolle_CV_Two_Page.md \
+            --html-path rendercv_output/Marine_Denolle_CV_Two_Page.html \
+            --png-path rendercv_output/Marine_Denolle_CV_Two_Page.png
+
+      - name: Warn if the two-page CV runs past two pages
+        run: |
+          if [ -e marine-cv-docs/rendercv_output/Marine_Denolle_CV_Two_Page_3.png ]; then
+            echo "::warning::Two-page CV is longer than two pages; trim marine-cv-docs/two_page_selected_publications.yaml"
+          fi
+
+      - name: Render publications-only list
         run: |
           uv run --frozen rendercv render \
             marine-cv-docs/Marine_Denolle_Publications.yaml \
-            --typst-path rendercv_output/Marine_Denolle_Publications.typ \
-            --pdf-path rendercv_output/Marine_Denolle_Publications.pdf \
-            --markdown-path rendercv_output/Marine_Denolle_Publications.md \
-            --html-path rendercv_output/Marine_Denolle_Publications.html \
-            --png-path rendercv_output/Marine_Denolle_Publications.png
+            --typst-path rendercv_output/Marine_Denolle_Publications_Only.typ \
+            --pdf-path rendercv_output/Marine_Denolle_Publications_Only.pdf \
+            --markdown-path rendercv_output/Marine_Denolle_Publications_Only.md \
+            --html-path rendercv_output/Marine_Denolle_Publications_Only.html \
+            --png-path rendercv_output/Marine_Denolle_Publications_Only.png
 
       - name: Commit rendered output if changed
         run: |
@@ -88,7 +107,8 @@ jobs:
           git config --local user.email "github-actions[bot]@users.noreply.github.com"
           git add marine-cv-docs/rendercv_output/
           git add marine-cv-docs/dept_cv_sections/
-          git add marine-cv-docs/Marine_Denolle_CV_no_publications.yaml
+          git add marine-cv-docs/Marine_Denolle_CV_No_Publications.yaml
+          git add marine-cv-docs/Marine_Denolle_CV_Two_Page.yaml
 
           if git diff --staged --quiet; then
             exit 0

@@ -80,8 +80,8 @@ locale:
 
 settings:
   render_command:
-    typst_path: rendercv_output/Marine_Denolle_Publications.typ
-    pdf_path: rendercv_output/Marine_Denolle_Publications.pdf
-    markdown_path: rendercv_output/Marine_Denolle_Publications.md
-    html_path: rendercv_output/Marine_Denolle_Publications.html
-    png_path: rendercv_output/Marine_Denolle_Publications.png
+    typst_path: rendercv_output/Marine_Denolle_Publications_Only.typ
+    pdf_path: rendercv_output/Marine_Denolle_Publications_Only.pdf
+    markdown_path: rendercv_output/Marine_Denolle_Publications_Only.md
+    html_path: rendercv_output/Marine_Denolle_Publications_Only.html
+    png_path: rendercv_output/Marine_Denolle_Publications_Only.png

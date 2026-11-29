@@ -134,8 +134,8 @@ locale:
 settings:
   current_date: '2026-01-16'
   render_command:
-    typst_path: rendercv_output/Marine_Denolle_CV_no_publications.typ
-    pdf_path: rendercv_output/Marine_Denolle_CV_no_publications.pdf
-    markdown_path: rendercv_output/Marine_Denolle_CV_no_publications.md
-    html_path: rendercv_output/Marine_Denolle_CV_no_publications.html
-    png_path: rendercv_output/Marine_Denolle_CV_no_publications.png
+    typst_path: rendercv_output/Marine_Denolle_CV_No_Publications.typ
+    pdf_path: rendercv_output/Marine_Denolle_CV_No_Publications.pdf
+    markdown_path: rendercv_output/Marine_Denolle_CV_No_Publications.md
+    html_path: rendercv_output/Marine_Denolle_CV_No_Publications.html
+    png_path: rendercv_output/Marine_Denolle_CV_No_Publications.png

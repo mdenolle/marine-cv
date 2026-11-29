@@ -22,7 +22,7 @@ def test_removes_only_publications_sections() -> None:
     assert "publications_legend:" not in out
     for kept in ("grants: !include", "review_panels: !include", "research_products: !include"):
         assert kept in out
-    assert "rendercv_output/Marine_Denolle_CV_no_publications.pdf" in out
+    assert "rendercv_output/Marine_Denolle_CV_No_Publications.pdf" in out
 
 
 def test_committed_copy_matches_full_cv() -> None:
