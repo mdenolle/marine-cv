@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Write Marine_Denolle_CV_no_publications.yaml: the full CV minus publications.
+"""Write Marine_Denolle_CV_No_Publications.yaml: the full CV minus publications.
 
 The copy is derived from Marine_Denolle_CV.yaml on every run (the deploy
 workflow calls this before rendering), so it never drifts from the full CV.
@@ -16,7 +16,7 @@ from pathlib import Path
 
 CV_DIR = Path(__file__).resolve().parent.parent / "marine-cv-docs"
 SOURCE = CV_DIR / "Marine_Denolle_CV.yaml"
-TARGET = CV_DIR / "Marine_Denolle_CV_no_publications.yaml"
+TARGET = CV_DIR / "Marine_Denolle_CV_No_Publications.yaml"
 
 # From the "Phase 5b: Publications" comment through the publications include.
 PUBLICATIONS_BLOCK = re.compile(
@@ -37,7 +37,7 @@ def build(source_text: str) -> str:
     if re.search(r"^\s*publications(_legend)?:", text, re.M):
         raise ValueError("publications section still present after removal")
     # Point the default render paths at this file's own outputs.
-    text = text.replace("rendercv_output/Marine_Denolle_CV.", "rendercv_output/Marine_Denolle_CV_no_publications.")
+    text = text.replace("rendercv_output/Marine_Denolle_CV_Full.", "rendercv_output/Marine_Denolle_CV_No_Publications.")
     return HEADER + text
 
 

@@ -1,0 +1,18 @@
+# Selected publications for the two-page CV (Marine_Denolle_CV_Two_Page.pdf).
+# Edit freely: one DOI per line, in the order they should appear. Each DOI
+# must match an entry in publications_section.yaml (generated from
+# denolle-pub.bib). Long author lists are shortened, always keeping M. Denolle.
+#
+# Default chosen on 2026-11-29: the 5 most recent and the 5 most cited
+# (OpenAlex, Nov 14) papers with M. Denolle as first or last author, plus NoisePy.
+- 10.1126/science.aec0970   # 2026 Agroseismology (Science)
+- 10.1093/gji/ggag061       # 2026 DeepSubDAS (GJI)
+- 10.1785/0220240413        # 2025 Training the Next Generation of Seismologists (SRL)
+- 10.5802/crgeos.310        # 2025 Ambient field seismology in critical zone hydrology (C. R. Géoscience)
+- 10.1029/2023JB028084      # 2024 Velocity change over 20 years at Parkfield (JGR)
+- 10.1785/0220190364        # 2020 NoisePy (SRL), added at M. Denolle's request
+- 10.1126/sciadv.1700578    # 2018 CNN for earthquake detection and location (Science Advances)
+- 10.1029/2018GL077706      # 2018 Tracking groundwater levels (GRL)
+- 10.1002/2016JB013105      # 2016 Self-similarity for shallow thrust earthquakes (JGR)
+- 10.1126/science.1245678   # 2014 Strong ground motion prediction using virtual earthquakes (Science)
+- 10.1029/2012JB009603      # 2013 Ground motion prediction from the ambient field (JGR)
