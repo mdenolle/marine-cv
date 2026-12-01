@@ -77,8 +77,8 @@
   entries-highlights-space-between-bullet-and-text: 0.3em,
   date: datetime(
     year: 2026,
-    month: 11,
-    day: 29,
+    month: 12,
+    day: 1,
   ),
 )
 
