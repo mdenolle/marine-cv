@@ -37,7 +37,7 @@
   doi: 10.1126/science.aec0970
   journal: Science, 392(6795), 306–310
   date: 2026-01
-  citations: 3
+  citations: 6
   media_coverage:
     - 'https://www.washington.edu/news/2026/03/19/earthquake-scientists-reveal-how-overplowing-weakens-soil-at-experimental-farm/'
     - 'https://grist.org/drought/fiber-optic-cables-reveal-a-serious-problem-at-the-heart-of-modern-farming/'
@@ -86,7 +86,7 @@
   doi: 10.26443/seismica.v5i1.2068
   journal: Seismica, 5(1)
   date: 2026-01
-  citations: 1
+  citations: 2
 
 - title: Seismological Analysis of Contemporary and Future Alpine Fault Earthquakes Using the Southern Alps Long Skinny Array (SALSA)
   authors:
@@ -104,7 +104,7 @@
   doi: 10.1785/0220250260
   journal: Seismological Research Letters
   date: 2026-01
-  citations: 1
+  citations: 2
 
 - title: Probing the Seattle Basin Edge Using a Dense Urban Nodal Array in 100 Backyards
   authors:
@@ -141,7 +141,7 @@
   url: https://doi.org/10.48550/arXiv.2512.19927
   journal: arXiv
   date: 2026-01
-  citations: 7
+  citations: 9
 
 - title: A Decadal Survey of the Near-Surface Seismic Velocity Response to Hydrological Variations in Utah, United States
   authors:
@@ -171,7 +171,7 @@
   doi: 10.26443/seismica.v4i2.1738
   journal: Seismica, 4(2)
   date: 2025-01
-  citations: 7
+  citations: 11
   media_coverage:
     - 'https://youtu.be/Q6Gt0-S_9WA?si=pz6REZqXWsolYXjc'
 
@@ -191,7 +191,7 @@
   doi: 10.1093/gji/ggaf322
   journal: Geophysical Journal International, 243(1), ggaf322
   date: 2025-01
-  citations: 13
+  citations: 16
 
 - title: "Training the Next Generation of Seismologists: Delivering Research‐Grade Software Education for Cloud and HPC Computing Through Diverse Training Modalities"
   authors:
@@ -246,7 +246,7 @@
   url: https://doi.org/10.5802/crgeos.310
   journal: Comptes Rendus. Géoscience, 357(G1), 425–451
   date: 2025-01
-  citations: 8
+  citations: 9
 
 - title: Denoising Offshore Distributed Acoustic Sensing Using Masked Auto-Encoders to Enhance Earthquake Detection
   authors:
@@ -260,7 +260,7 @@
   url: https://doi.org/10.1029/2024JB029728
   journal: "Journal of Geophysical Research: Solid Earth, 130(2), e2024JB029728"
   date: 2025-01
-  citations: 25
+  citations: 31
 
 - title: Multiplexed Distributed Acoustic Sensing Offshore Central Oregon
   authors:
@@ -276,7 +276,7 @@
   url: https://doi.org/10.1785/0220240460
   journal: Seismological Research Letters, 96(2A), 784–800
   date: 2025-01
-  citations: 25
+  citations: 27
   media_coverage:
     - 'https://www.washington.edu/news/2025/07/24/seismologists-use-fiber-optic-cables-to-study-offshore-faults/'
     - 'https://phys.org/news/2025-07-ai-fiber-optics-reveal-hidden.html'
@@ -294,7 +294,7 @@
   url: https://doi.org/10.1029/2024JH000247
   journal: "Journal of Geophysical Research: Machine Learning and Computation, 1(3), e2024JH000247"
   date: 2024-01
-  citations: 14
+  citations: 22
 
 - title: Analyzing Volcanic, Tectonic, and Environmental Influences on the Seismic Velocity from 25 Years of Data at Mount St. Helens
   authors:
@@ -308,7 +308,7 @@
   url: https://doi.org/10.1785/0220240088
   journal: Seismological Research Letters, 95(5), 2674–2688
   date: 2024-01
-  citations: 8
+  citations: 9
 
 - title: Examining 22 Years of Ambient Seismic Wavefield at Mount St. Helens
   authors:
@@ -322,7 +322,7 @@
   url: https://doi.org/10.1785/0220240079
   journal: Seismological Research Letters, 95(5), 2622–2636
   date: 2024-01
-  citations: 7
+  citations: 8
 
 - title: Impact of Temperature and Relative Humidity Variations on Coda Waves in Concrete
   authors:
@@ -335,7 +335,7 @@
   url: https://doi.org/10.1038/s41598-024-69564-4
   journal: Scientific Reports, 14(1), 18861
   date: 2024-01
-  citations: 27
+  citations: 30
 
 - title: Monitoring velocity change over 20 years at Parkfield
   authors:
@@ -347,7 +347,7 @@
   url: https://doi.org/10.1029/2023JB028084
   journal: "Journal of Geophysical Research: Solid Earth, 129(4), e2023JB028084"
   date: 2024-01
-  citations: 17
+  citations: 18
 
 - title: "Discrimination between icequakes and earthquakes in southern Alaska: an exploration of waveform features using random forest algorithm"
   authors:
@@ -359,7 +359,7 @@
   url: https://doi.org/10.1093/gji/ggae106
   journal: Geophysical Journal International, 237(2), 1189–1207
   date: 2024-01
-  citations: 7
+  citations: 9
 
 - title: Ocean Coupling Limits Rupture Velocity of Fastest Observed Ice Shelf Rift Propagation Event
   authors:
@@ -390,7 +390,7 @@
   url: https://doi.org/10.1029/2023AV001002
   journal: AGU Advances, 5(1), e2023AV001002
   date: 2024-01
-  citations: 9
+  citations: 11
   media_coverage:
     - 'https://www.washington.edu/news/2024/01/29/qa-how-slow-slip-earthquakes-may-be-driven-by-deep-hydraulic-fracturing/'
     - 'https://eos.org/research-spotlights/scientists-model-whats-moving-beneath-earths-surface'
@@ -413,7 +413,7 @@
   url: https://doi.org/10.1038/s41567-023-02365-0
   journal: Nature Physics, 20(4), 660–665
   date: 2024-01
-  citations: 35
+  citations: 36
 
 - title: An Object Storage for Distributed Acoustic Sensing
   authors:
@@ -427,7 +427,7 @@
   doi: 10.1785/0220230172
   journal: Seismological Research Letters, 95(1), 499–511
   date: 2024-01
-  citations: 14
+  citations: 19
 
 - title: Improved observations of deep earthquake ruptures using machine learning
   authors:
@@ -451,7 +451,7 @@
   url: https://doi.org/10.1109/TGRS.2023.3320148
   journal: IEEE Transactions on Geoscience and Remote Sensing, 61, 1–17
   date: 2023-01
-  citations: 22
+  citations: 28
 
 - title: "Seismology in the cloud: guidance for the individual researcher"
   authors:
@@ -464,7 +464,7 @@
   url: https://doi.org/10.26443/seismica.v2i2.979
   journal: Seismica, 2(2)
   date: 2023-01
-  citations: 9
+  citations: 10
 
 - title: Curated Pacific Northwest AI-ready Seismic Dataset
   authors:
@@ -481,7 +481,7 @@
   url: https://doi.org/10.26443/seismica.v2i1.368
   journal: Seismica, 2(1)
   date: 2023-01
-  citations: 45
+  citations: 54
 
 - title: Probing environmental and tectonic changes underneath Mexico City with the urban seismic field
   authors:
@@ -509,7 +509,7 @@
   url: https://doi.org/10.1029/2022JB025553
   journal: "Journal of Geophysical Research: Solid Earth, 128(1), e2022JB025553"
   date: 2023-01
-  citations: 39
+  citations: 41
 
 - title: A multitask encoder--decoder to separate earthquake and ambient noise signal in seismograms
   authors:
@@ -521,7 +521,7 @@
   url: https://doi.org/10.1093/gji/ggac290
   journal: Geophysical Journal International, 231(3), 1806–1822
   date: 2022-01
-  citations: 29
+  citations: 31
 
 - title: "Pronounced Seismic Anisotropy in Kanto Sedimentary Basin: A Case Study of Using Dense Arrays, Ambient Noise Seismology, and Multi-Modal Surface-Wave Imaging"
   authors:
@@ -532,7 +532,7 @@
   url: https://doi.org/10.1029/2022JB024613
   journal: "Journal of Geophysical Research: Solid Earth, 127(8), e2022JB024613"
   date: 2022-01
-  citations: 32
+  citations: 35
 
 - title: Imaging the Kanto Basin seismic basement with earthquake and noise autocorrelation functions
   authors:
@@ -544,7 +544,7 @@
   url: https://doi.org/10.1093/gji/ggac101
   journal: Geophysical Journal International, 230(2), 1080–1091
   date: 2022-01
-  citations: 21
+  citations: 22
 
 - title: "Tracking the Cracking: a Holistic Analysis of Rapid Ice Shelf Fracture Using Seismology, Geodesy, and Satellite Imagery on the Pine Island Glacier Ice Shelf, West Antarctica"
   authors:
@@ -557,7 +557,7 @@
   url: https://doi.org/10.1029/2021GL097604
   journal: Geophysical Research Letters, 49(10), e2021GL097604
   date: 2022-01
-  citations: 27
+  citations: 29
 
 - title: Detecting Elevated Pore Pressure due to Wastewater Injection Using Ambient Noise Monitoring
   authors:
@@ -580,7 +580,7 @@
   url: https://doi.org/10.1029/2021AV000413
   journal: AGU Advances, 2(3), e2021AV000413
   date: 2021-01
-  citations: 19
+  citations: 20
   media_coverage:
     - 'https://eos.org/editor-highlights/the-highs-and-the-lows-of-megathrust-earthquakes'
 
@@ -594,7 +594,7 @@
   url: https://doi.org/10.1093/gji/ggab140
   journal: Geophysical Journal International, 226(2), 828–846
   date: 2021-01
-  citations: 54
+  citations: 59
 
 - title: Source time function clustering reveals patterns in earthquake dynamics
   authors:
@@ -606,7 +606,7 @@
   url: https://doi.org/10.1785/0220200403
   journal: Seismological Research Letters, 92(4), 2343–2353
   date: 2021-01
-  citations: 26
+  citations: 32
 
 - title: "SeisNoise.jl: Ambient Seismic Noise Cross Correlation on the CPU and GPU in Julia"
   authors:
@@ -617,7 +617,7 @@
   url: https://doi.org/10.1785/0220200192
   journal: Seismological Research Letters, 92(1), 517–527
   date: 2021-01
-  citations: 19
+  citations: 23
 
 - title: Quiet Anthropocene, quiet Earth
   authors:
@@ -628,7 +628,7 @@
   url: https://doi.org/10.1126/science.abd8358
   journal: Science, 369(6509), 1299–1300
   date: 2020-01
-  citations: 13
+  citations: 16
 
 - title: "SeisIO: A Fast, Efficient Geophysical Data Architecture for the Julia Language"
   authors:
@@ -641,7 +641,7 @@
   url: https://doi.org/10.1785/0220190295
   journal: Seismological Research Letters, 91(4), 2368–2377
   date: 2020-01
-  citations: 11
+  citations: 12
 
 - title: "NoisePy: A new high-performance python tool for ambient-noise seismology"
   authors:
@@ -652,7 +652,7 @@
   url: https://doi.org/10.1785/0220190364
   journal: Seismological Research Letters, 91(3), 1853–1866
   date: 2020-01
-  citations: 73
+  citations: 83
 
 - title: "Earthquakes Within Earthquakes: Patterns in Rupture Complexity"
   authors:
@@ -665,7 +665,7 @@
   url: https://doi.org/10.1029/2019GL083093
   journal: Geophysical Research Letters, 46(13), 7352–7360
   date: 2019-01
-  citations: 38
+  citations: 39
   media_coverage:
     - 'https://news.harvard.edu/gazette/story/2019/08/early-seismic-waves-hold-the-clue-to-the-power-of-the-main-temblor/'
 
@@ -678,7 +678,7 @@
   url: https://doi.org/10.1785/0120180320
   journal: Bulletin of the Seismological Society of America, 109(4), 1312–1330
   date: 2019-01
-  citations: 12
+  citations: 13
 
 - title: Energetic Onset of Earthquakes
   authors:
@@ -711,7 +711,7 @@
   url: https://doi.org/10.1029/2018JB016602
   journal: "Journal of Geophysical Research: Solid Earth, 124(2), 1544–1568"
   date: 2019-01
-  citations: 26
+  citations: 28
 
 - title: Complex near-surface rheology inferred from the response of greater Tokyo to strong ground motions
   authors:
@@ -724,7 +724,7 @@
   url: https://doi.org/10.1029/2018JB015697
   journal: "Journal of Geophysical Research: Solid Earth, 123(7), 5710–5729"
   date: 2018-01
-  citations: 59
+  citations: 60
 
 - title: Strong Shaking Predicted in Tokyo From an Expected M7+ Itoigawa-Shizuoka Earthquake
   authors:
@@ -737,7 +737,7 @@
   url: https://doi.org/10.1029/2017JB015184
   journal: "Journal of Geophysical Research: Solid Earth, 123(5), 3968–3992"
   date: 2018-01
-  citations: 18
+  citations: 19
 
 - title: "Improved model fitting for the empirical Green's function approach using hierarchical models"
   authors:
@@ -748,7 +748,7 @@
   url: https://doi.org/10.1002/2017JB014943
   journal: "Journal of Geophysical Research: Solid Earth, 123(4), 2923–2942"
   date: 2018-01
-  citations: 16
+  citations: 18
 
 - title: Tracking groundwater levels using the ambient seismic field
   authors:
@@ -759,7 +759,7 @@
   url: https://doi.org/10.1029/2018GL077706
   journal: Geophysical Research Letters, 45(13), 6459–6465
   date: 2018-01
-  citations: 218
+  citations: 232
 
 - title: Convolutional neural network for earthquake detection and location
   authors:
@@ -771,7 +771,7 @@
   url: https://doi.org/10.1126/sciadv.1700578
   journal: Science Advances, 4(2), e1700578
   date: 2018-01
-  citations: 963
+  citations: 1051
   media_coverage:
     - 'https://news.harvard.edu/gazette/story/2018/03/researchers-create-algorithm-to-separate-earthquakes-from-seismic-noise/'
 
@@ -785,7 +785,7 @@
   url: https://doi.org/10.1002/2017JB014265
   journal: "Journal of Geophysical Research: Solid Earth, 123(1), 344–367"
   date: 2018-01
-  citations: 17
+  citations: 18
 
 - title: "Multicomponent C3 Green's Functions for Improved Long-Period Ground-Motion Prediction"
   authors:
@@ -797,7 +797,7 @@
   url: https://doi.org/10.1785/0120170053
   journal: Bulletin of the Seismological Society of America, 107(6), 2836–2845
   date: 2017-01
-  citations: 11
+  citations: 12
 
 - title: Retrieving impulse response function amplitudes from the ambient seismic field
   authors:
@@ -825,7 +825,7 @@
   url: https://doi.org/10.1093/gji/ggw205
   journal: Geophysical Journal International, 206(2), 1261–1272
   date: 2016-01
-  citations: 67
+  citations: 71
 
 - title: New perspectives on self-similarity for shallow thrust earthquakes
   authors:
@@ -836,7 +836,7 @@
   url: https://doi.org/10.1002/2016JB013105
   journal: "Journal of Geophysical Research: Solid Earth, 121(9), 6533–6565"
   date: 2016-01
-  citations: 133
+  citations: 136
 
 - title: Dynamics of the 2015 M7.8 Nepal earthquake
   authors:
@@ -863,7 +863,7 @@
   url: https://doi.org/10.1002/2014JB011346
   journal: "Journal of Geophysical Research: Solid Earth, 119(8), 6421–6451"
   date: 2014-01
-  citations: 264
+  citations: 271
 
 - title: Long-period seismic amplification in the Kanto Basin from the ambient seismic field
   authors:
@@ -877,7 +877,7 @@
   url: https://doi.org/10.1002/2014GL059425
   journal: Geophysical Research Letters, 41(7), 2319–2325
   date: 2014-01
-  citations: 67
+  citations: 70
 
 - title: Strong Ground Motion Prediction using Virtual Earthquakes
   authors:
@@ -890,7 +890,7 @@
   url: https://doi.org/10.1126/science.1245678
   journal: Science, 343(6169), 399–403
   date: 2014-01
-  citations: 127
+  citations: 132
   media_coverage:
     - 'https://www.youtube.com/watch?v=WTg3GzGCRfA'
 
@@ -905,7 +905,7 @@
   url: https://doi.org/10.1029/2012JB009603
   journal: "Journal of Geophysical Research: Solid Earth, 118(5), 2102–2118"
   date: 2013-01
-  citations: 74
+  citations: 76
 
 - title: A numeric evaluation of attenuation from ambient noise correlation functions
   authors:
@@ -918,7 +918,7 @@
   url: https://doi.org/10.1002/2012JB009513
   journal: "Journal of Geophysical Research: Solid Earth, 118(12), 6134–6145"
   date: 2013-01
-  citations: 65
+  citations: 66
 
 - title: Solving the Surface-Wave Eigenproblem with Chebyshev Spectral Collocation
   authors:
@@ -930,7 +930,7 @@
   url: https://doi.org/10.1785/0120110183
   journal: Bulletin of the Seismological Society of America, 102(3), 1214–1223
   date: 2012-01
-  citations: 40
+  citations: 41
 
 - title: On amplitude information carried by the ambient seismic field
   authors:
@@ -959,5 +959,5 @@
   url: https://doi.org/10.1111/j.1365-246X.2009.04458.x
   journal: Geophysical Journal International, 180(2), 703–714
   date: 2010-01
-  citations: 82
+  citations: 85
 
