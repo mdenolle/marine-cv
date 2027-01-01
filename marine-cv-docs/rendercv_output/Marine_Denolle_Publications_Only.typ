@@ -5,7 +5,7 @@
 #show: rendercv.with(
   name: "Marine A. Denolle",
   footer: context { [#emph[Marine A. Denolle -- #str(here().page())\/#str(counter(page).final().first())]] },
-  top-note: [ #emph[Last updated in 2026] ],
+  top-note: [ #emph[Last updated in 2027] ],
   locale-catalog-language: "en",
   page-size: "us-letter",
   page-top-margin: 0.7in,
@@ -76,8 +76,8 @@
   entries-highlights-space-between-items: 0.1cm,
   entries-highlights-space-between-bullet-and-text: 0.3em,
   date: datetime(
-    year: 2026,
-    month: 12,
+    year: 2027,
+    month: 1,
     day: 1,
   ),
 )

@@ -86,7 +86,7 @@ cv:
         doi: 10.1126/science.aec0970
         journal: Science, 392(6795), 306–310
         date: 2026-01
-        citations: 3
+        citations: 6
       - title: 'DeepSubDAS: an earthquake phase picker from submarine distributed acoustic sensing data'
         authors:
         - Han Xiao
@@ -123,7 +123,7 @@ cv:
         url: https://doi.org/10.5802/crgeos.310
         journal: Comptes Rendus. Géoscience, 357(G1), 425–451
         date: 2025-01
-        citations: 8
+        citations: 9
       - title: Monitoring velocity change over 20 years at Parkfield
         authors:
         - '*K. Okubo*'
@@ -134,7 +134,7 @@ cv:
         url: https://doi.org/10.1029/2023JB028084
         journal: 'Journal of Geophysical Research: Solid Earth, 129(4), e2023JB028084'
         date: 2024-01
-        citations: 17
+        citations: 18
       - title: 'NoisePy: A new high-performance python tool for ambient-noise seismology'
         authors:
         - '*C. Jiang*'
@@ -144,7 +144,7 @@ cv:
         url: https://doi.org/10.1785/0220190364
         journal: Seismological Research Letters, 91(3), 1853–1866
         date: 2020-01
-        citations: 73
+        citations: 83
       - title: Convolutional neural network for earthquake detection and location
         authors:
         - '*T. Perol*'
@@ -155,7 +155,7 @@ cv:
         url: https://doi.org/10.1126/sciadv.1700578
         journal: Science Advances, 4(2), e1700578
         date: 2018-01
-        citations: 963
+        citations: 1051
       - title: Tracking groundwater levels using the ambient seismic field
         authors:
         - '*T. Clements*'
@@ -165,7 +165,7 @@ cv:
         url: https://doi.org/10.1029/2018GL077706
         journal: Geophysical Research Letters, 45(13), 6459–6465
         date: 2018-01
-        citations: 218
+        citations: 232
       - title: New perspectives on self-similarity for shallow thrust earthquakes
         authors:
         - '**M. Denolle**'
@@ -175,7 +175,7 @@ cv:
         url: https://doi.org/10.1002/2016JB013105
         journal: 'Journal of Geophysical Research: Solid Earth, 121(9), 6533–6565'
         date: 2016-01
-        citations: 133
+        citations: 136
       - title: Strong Ground Motion Prediction using Virtual Earthquakes
         authors:
         - '**M. Denolle**'
@@ -187,7 +187,7 @@ cv:
         url: https://doi.org/10.1126/science.1245678
         journal: Science, 343(6169), 399–403
         date: 2014-01
-        citations: 127
+        citations: 132
       - title: Ground Motion Prediction of Realistic Earthquake Sources Using the Ambient Seismic Field
         authors:
         - '**M. Denolle**'
@@ -199,7 +199,7 @@ cv:
         url: https://doi.org/10.1029/2012JB009603
         journal: 'Journal of Geophysical Research: Solid Earth, 118(5), 2102–2118'
         date: 2013-01
-        citations: 74
+        citations: 76
 
 design:
   theme: moderncv  # Options: moderncv, classic, engineeringresumes, sb2nov, engineeringclassic

@@ -35,17 +35,17 @@
 
 
 # Research Impact Summary
-**Research Citations:** 3,394 total (h-index: 26, i10: 52) (OpenAlex) | 4,036 total (h-index: 30, i10: 54) (Google Scholar, Nov 2026)
+**Research Citations:** 3,641 total (h-index: 28, i10: 54) (OpenAlex) | 4,036 total (h-index: 30, i10: 54) (Google Scholar, Nov 2026)
 
 **Publications:** 67 peer-reviewed | 6 Nature/Science-family (T1) | 39 AGU-flagship (T2) | 21 domain journals (T3) | 1 preprints
 
 **Research Funding:** Lead PI: $5.5M (17 grants) | Co-PI/Co-I: $4.6M (7 grants) | Fellowships: $878K (2)
 
-**Open-Source Software:** 453 GitHub stars | 270 forks | 29 active repos | NoisePy: 225 stars, 83 forks, 20 contributors | 468+ PyPI downloads/yr
+**Open-Source Software:** 457 GitHub stars | 269 forks | 32 active repos | NoisePy: 227 stars, 84 forks, 20 contributors | 564+ PyPI downloads/yr
 
 **Mentoring:** 8 PhD (3 current, 5 graduated) | 11 postdocs | 16+ undergrads | 10 co-supervised grad students | 5 became faculty
 
-**Broader Impact:** mlgeo-book: 21 GitHub stars
+**Broader Impact:** mlgeo-book: 22 GitHub stars
 
 # Employment
 ## **Consultant**, Aligned HQ -- Remote
