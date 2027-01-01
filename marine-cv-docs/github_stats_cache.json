@@ -1,51 +1,50 @@
 {
-  "last_updated": "2026-12-01T03:18:02.199275",
+  "last_updated": "2027-01-01T03:12:31.856195",
   "github": {
     "aggregate": {
-      "total_repos": 157,
-      "total_stars": 457,
-      "total_forks": 269,
-      "total_watchers": 457,
-      "total_open_issues": 162,
-      "active_repos": 32,
+      "total_repos": 158,
+      "total_stars": 463,
+      "total_forks": 266,
+      "total_watchers": 463,
+      "total_open_issues": 169,
+      "active_repos": 35,
       "languages": {
         "JavaScript": 4,
-        "Python": 14,
-        "HTML": 7,
-        "Jupyter Notebook": 56,
+        "HTML": 9,
+        "Python": 15,
+        "Jupyter Notebook": 55,
         "Matlab": 2,
-        "TeX": 3,
         "MATLAB": 1,
         "HCL": 1,
         "Shell": 1,
-        "Dockerfile": 1
+        "Dockerfile": 1,
+        "TeX": 2
       }
     },
     "per_account": {
       "mdenolle": {
-        "total_repos": 28,
-        "total_stars": 42,
+        "total_repos": 29,
+        "total_stars": 43,
         "total_forks": 16,
-        "total_watchers": 42,
+        "total_watchers": 43,
         "total_open_issues": 18,
-        "active_repos": 7,
+        "active_repos": 9,
         "languages": {
           "JavaScript": 2,
-          "Python": 2,
-          "HTML": 2,
-          "Jupyter Notebook": 4,
+          "HTML": 4,
+          "Python": 3,
+          "Jupyter Notebook": 3,
           "Matlab": 2,
-          "TeX": 1,
           "MATLAB": 1
         }
       },
       "Denolle-Lab": {
         "total_repos": 60,
-        "total_stars": 71,
+        "total_stars": 73,
         "total_forks": 26,
-        "total_watchers": 71,
-        "total_open_issues": 76,
-        "active_repos": 19,
+        "total_watchers": 73,
+        "total_open_issues": 77,
+        "active_repos": 17,
         "languages": {
           "HCL": 1,
           "Shell": 1,
@@ -59,10 +58,10 @@
       },
       "noisepy": {
         "total_repos": 3,
-        "total_stars": 228,
-        "total_forks": 84,
-        "total_watchers": 228,
-        "total_open_issues": 15,
+        "total_stars": 229,
+        "total_forks": 86,
+        "total_watchers": 229,
+        "total_open_issues": 21,
         "active_repos": 3,
         "languages": {
           "Python": 3
@@ -70,11 +69,11 @@
       },
       "geo-smart": {
         "total_repos": 65,
-        "total_stars": 116,
-        "total_forks": 143,
-        "total_watchers": 116,
+        "total_stars": 118,
+        "total_forks": 138,
+        "total_watchers": 118,
         "total_open_issues": 53,
-        "active_repos": 3,
+        "active_repos": 6,
         "languages": {
           "Python": 4,
           "HTML": 2,
@@ -98,30 +97,30 @@
         "owner": "noisepy",
         "url": "https://github.com/noisepy/NoisePy",
         "description": "Ambient-Noise Seismology Package",
-        "stars": 227,
-        "forks": 84,
-        "watchers": 227,
-        "open_issues": 12,
+        "stars": 228,
+        "forks": 86,
+        "watchers": 228,
+        "open_issues": 18,
         "contributors": 20,
         "language": "Python",
         "created_at": "2018-11-16T13:30:48Z",
-        "updated_at": "2026-11-21T12:54:53Z",
-        "pushed_at": "2026-11-12T05:56:26Z"
+        "updated_at": "2026-12-17T19:34:43Z",
+        "pushed_at": "2026-12-04T13:52:33Z"
       },
       "geo-smart/deep-snow": {
         "name": "deep-snow",
         "owner": "geo-smart",
         "url": "https://github.com/geo-smart/deep-snow",
         "description": "Machine learning models for remote sensing snow depth retrieval",
-        "stars": 26,
+        "stars": 27,
         "forks": 25,
-        "watchers": 26,
+        "watchers": 27,
         "open_issues": 1,
         "contributors": 24,
         "language": "Jupyter Notebook",
         "created_at": "2023-09-15T21:28:38Z",
-        "updated_at": "2026-10-20T17:33:59Z",
-        "pushed_at": "2026-11-04T23:24:27Z"
+        "updated_at": "2026-12-01T21:29:37Z",
+        "pushed_at": "2026-12-23T23:23:14Z"
       },
       "geo-smart/mlgeo-book": {
         "name": "mlgeo-book",
@@ -129,14 +128,29 @@
         "url": "https://github.com/geo-smart/mlgeo-book",
         "description": "Instructor version of the GeoSMART curriculum book for ESS 469/569",
         "stars": 22,
-        "forks": 12,
+        "forks": 14,
         "watchers": 22,
         "open_issues": 10,
         "contributors": 7,
         "language": "Jupyter Notebook",
         "created_at": "2022-09-29T06:39:59Z",
         "updated_at": "2026-11-09T20:07:06Z",
-        "pushed_at": "2026-11-30T17:58:19Z"
+        "pushed_at": "2026-12-07T18:13:26Z"
+      },
+      "mdenolle/academic-practice-agents": {
+        "name": "academic-practice-agents",
+        "owner": "mdenolle",
+        "url": "https://github.com/mdenolle/academic-practice-agents",
+        "description": "collection of skills to support academic professional life",
+        "stars": 17,
+        "forks": 0,
+        "watchers": 17,
+        "open_issues": 0,
+        "contributors": 2,
+        "language": "JavaScript",
+        "created_at": "2026-02-27T17:17:18Z",
+        "updated_at": "2026-12-13T07:45:02Z",
+        "pushed_at": "2026-12-11T23:11:58Z"
       },
       "Denolle-Lab/Shi_etal_2023_denoiseDAS": {
         "name": "Shi_etal_2023_denoiseDAS",
@@ -152,21 +166,6 @@
         "created_at": "2023-11-07T23:30:39Z",
         "updated_at": "2026-07-02T02:08:25Z",
         "pushed_at": "2025-12-14T17:39:01Z"
-      },
-      "mdenolle/academic-practice-agents": {
-        "name": "academic-practice-agents",
-        "owner": "mdenolle",
-        "url": "https://github.com/mdenolle/academic-practice-agents",
-        "description": "collection of skills to support academic professional life",
-        "stars": 15,
-        "forks": 0,
-        "watchers": 15,
-        "open_issues": 0,
-        "contributors": 2,
-        "language": "JavaScript",
-        "created_at": "2026-02-27T17:17:18Z",
-        "updated_at": "2026-10-23T21:42:48Z",
-        "pushed_at": "2026-08-03T11:07:46Z"
       },
       "Denolle-Lab/greenlanDAS": {
         "name": "greenlanDAS",
@@ -188,14 +187,14 @@
         "owner": "geo-smart",
         "url": "https://github.com/geo-smart/spacetime-elevation",
         "description": "Spatiotemporal prediction of surface elevation changes on icy terrain (glacier, snow) from repeat DEMs",
-        "stars": 11,
+        "stars": 12,
         "forks": 4,
-        "watchers": 11,
+        "watchers": 12,
         "open_issues": 0,
         "contributors": 11,
         "language": "Jupyter Notebook",
         "created_at": "2023-09-25T23:36:01Z",
-        "updated_at": "2026-10-23T09:43:28Z",
+        "updated_at": "2026-12-22T14:32:14Z",
         "pushed_at": "2023-11-27T07:00:25Z"
       },
       "Denolle-Lab/seismicloud": {
@@ -228,6 +227,21 @@
         "updated_at": "2025-11-23T05:13:25Z",
         "pushed_at": "2024-12-12T16:31:01Z"
       },
+      "Denolle-Lab/FarmDAS": {
+        "name": "FarmDAS",
+        "owner": "Denolle-Lab",
+        "url": "https://github.com/Denolle-Lab/FarmDAS",
+        "description": "Scripts to process DAS data from the England farms",
+        "stars": 8,
+        "forks": 0,
+        "watchers": 8,
+        "open_issues": 0,
+        "contributors": 2,
+        "language": "Jupyter Notebook",
+        "created_at": "2023-06-26T17:13:17Z",
+        "updated_at": "2026-12-15T20:56:44Z",
+        "pushed_at": "2026-02-02T18:54:18Z"
+      },
       "mdenolle/dvv-coupling-framework": {
         "name": "dvv-coupling-framework",
         "owner": "mdenolle",
@@ -242,21 +256,6 @@
         "created_at": "2026-04-01T19:40:02Z",
         "updated_at": "2026-07-05T23:47:02Z",
         "pushed_at": "2026-07-05T23:46:58Z"
-      },
-      "Denolle-Lab/FarmDAS": {
-        "name": "FarmDAS",
-        "owner": "Denolle-Lab",
-        "url": "https://github.com/Denolle-Lab/FarmDAS",
-        "description": "Scripts to process DAS data from the England farms",
-        "stars": 7,
-        "forks": 0,
-        "watchers": 7,
-        "open_issues": 0,
-        "contributors": 2,
-        "language": "Jupyter Notebook",
-        "created_at": "2023-06-26T17:13:17Z",
-        "updated_at": "2026-04-17T14:29:26Z",
-        "pushed_at": "2026-02-02T18:54:18Z"
       },
       "geo-smart/global_lstm_swe_modeling": {
         "name": "global_lstm_swe_modeling",
@@ -294,7 +293,7 @@
         "url": "https://github.com/geo-smart/mlgeo-book-student",
         "description": "Student version of the GeoSMART curriculum book for ESS 469/569 with exercises left blank",
         "stars": 6,
-        "forks": 7,
+        "forks": 6,
         "watchers": 6,
         "open_issues": 3,
         "contributors": 5,
@@ -367,9 +366,9 @@
   },
   "pypi": {
     "noisepy": {
-      "last_day": 0,
-      "last_week": 20,
-      "last_month": 47
+      "last_day": 2,
+      "last_week": 21,
+      "last_month": 70
     }
   }
 }
